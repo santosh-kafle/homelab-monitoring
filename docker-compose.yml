@@ -6,7 +6,7 @@ name: homelab-monitoring
 services:
 
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     container_name: prometheus
     restart: unless-stopped
     #node exporter is on the host network so the only easy way to scrape it is to
